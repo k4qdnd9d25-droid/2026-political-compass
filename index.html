@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>2026 Political Compass</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="intro" id="introScreen">
+        <div class="intro-copy">
+          <p class="eyebrow">2026 Compass Test</p>
+          <h1>Globalist, Nationalist, Technologist, Naturalist</h1>
+          <p>
+            Answer each statement honestly. Your result plots you across two axes:
+            globalist to nationalist, and naturalist to technologist.
+          </p>
+          <button class="primary-action" id="startButton" type="button">Start Test</button>
+        </div>
+        <div class="axis-preview" aria-hidden="true">
+          <span class="axis-label top">Technologist</span>
+          <span class="axis-label right">Nationalist</span>
+          <span class="axis-label bottom">Naturalist</span>
+          <span class="axis-label left">Globalist</span>
+          <span class="preview-point"></span>
+        </div>
+      </section>
+
+      <section class="quiz hidden" id="quizScreen" aria-live="polite">
+        <header class="quiz-header">
+          <div>
+            <p class="eyebrow" id="progressLabel">Question 1 of 20</p>
+            <h2 id="questionText"></h2>
+          </div>
+          <div class="progress-track" aria-hidden="true">
+            <span id="progressBar"></span>
+          </div>
+        </header>
+
+        <div class="answer-grid" id="answerGrid"></div>
+
+        <footer class="quiz-controls">
+          <button class="secondary-action" id="backButton" type="button">Back</button>
+          <button class="secondary-action" id="skipButton" type="button">Neutral</button>
+        </footer>
+      </section>
+
+      <section class="results hidden" id="resultsScreen">
+        <div class="results-layout">
+          <div class="result-panel">
+            <p class="eyebrow">Your Result</p>
+            <h2 id="resultTitle"></h2>
+            <p id="resultDescription"></p>
+            <div class="score-row">
+              <span id="xScoreLabel"></span>
+              <span id="yScoreLabel"></span>
+            </div>
+            <div class="result-actions">
+              <button class="primary-action" id="restartButton" type="button">Retake</button>
+              <button class="secondary-action" id="copyButton" type="button">Copy Result</button>
+            </div>
+          </div>
+
+          <div class="compass-card">
+            <div class="compass" id="compass">
+              <span class="axis-label top">Technologist</span>
+              <span class="axis-label right">Nationalist</span>
+              <span class="axis-label bottom">Naturalist</span>
+              <span class="axis-label left">Globalist</span>
+              <span class="quadrant q1">National Technologist</span>
+              <span class="quadrant q2">Global Technologist</span>
+              <span class="quadrant q3">Global Naturalist</span>
+              <span class="quadrant q4">National Naturalist</span>
+              <span class="result-point" id="resultPoint"></span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
